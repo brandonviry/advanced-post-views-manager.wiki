@@ -1,4 +1,4 @@
-# Architecture
+
 
 Vue d’ensemble technique.
 
