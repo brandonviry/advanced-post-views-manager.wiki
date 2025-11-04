@@ -1,4 +1,4 @@
-# Advanced Post Views Manager — Wiki
+
 
 Bienvenue sur la documentation fonctionnelle du plugin Advanced Post Views Manager.
 
